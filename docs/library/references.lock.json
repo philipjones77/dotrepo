@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "archive_sha256": "1568d2fddc736ed34487bccc770bec625f9884a4613dc32a9d424355935a0d0e",
-  "vendor": "vendor/references/1568d2fddc736ed34487bccc770bec625f9884a4613dc32a9d424355935a0d0e",
+  "archive_sha256": "f589d31cca0aea008f2f0449401dfcc8e390ae42cde932164a1ca22b2fed6740",
+  "vendor": "vendor/references/f589d31cca0aea008f2f0449401dfcc8e390ae42cde932164a1ca22b2fed6740",
   "files": {
     "README.md": "7089870b03f1803fc196a179828b6035515be67106e2cc093f9bd29ce8d4de07",
     "bibliography/adhoc.bib": "3e0b27e2a3aedaa9328a50cb91ef074b995469114594afa421a0d03cbf69403d",
     "bibliography/biostatistics.bib": "e31a3d73fb37a6c5bd9371553d74650dcd4e5293a8557c8b44c4b46de353a547",
-    "bibliography/computational.bib": "a31a68bd81ccd309a456eadc4b453945983598490801390edb323d5014479849",
+    "bibliography/computational.bib": "31e521c82882d19832b98638343e9c3fb366b7ada4286faa9c29d3eafc51d505",
     "bibliography/datasets.bib": "906f213d04b390da1649cfaf5578424f0409a2f7cdacd9f5337a0496e6b076ae",
     "bibliography/dictionary.bib": "598b151690534cbb7e1517f70e793509e9a66ab79a1c64906e2eca0dd313c4b3",
     "bibliography/encyclopedia.bib": "0cb62d4eb355e21e61f39e03af5ef7352b958f1ada7aa503880b31437f174de9",
@@ -16,7 +16,7 @@
     "bibliography/probability.bib": "291f646fd6e8a2ce6eb4bfa147e5294c450910bbe7c20802fe1130ba2af63c3e",
     "bibliography/random_fields.bib": "3b736fe158a591d405cd5185dff1ccc43a2162e48207ce8b8d36677b51b438cd",
     "bibliography/software.bib": "525a5fd78dfce9718e0adda11e2dd58a0a5ff3d059292b839c600df6ff8c7ec7",
-    "bibliography/statistics.bib": "0f64157af66e193ce2e37930a9056204179a13d723a4edf7301e7c04564975cd",
+    "bibliography/statistics.bib": "554deaee544e057808cedb5c9591f03dc15cd84af83d4b202e9a55df3bfb9d66",
     "definitions/CT_asymptotic_objects.md": "2bb1ca58f4d92ec1ae47e7eff09abb24ccc4c87edf36d5060e384c8aace72da0",
     "definitions/CT_boundary_layer_objects.md": "06b175223f6a543327967236cfb1f653e83622120533339d25780584b684ab08",
     "definitions/CT_comp_ssmm_phase1_pattern.md": "e86e87094dd4e02794f8d928fe401331e305887dc4fd6b78f70b47d3f8e71b76",
@@ -63,7 +63,7 @@
     "images/foxh.bib": "c42d5df6a0324cef52eb5b469ad47c63495f18f05f226be4e50c8f99c882ee8b",
     "images/hierarchical.bib": "76274d91df4799149beafb4985c2a3c5d93634d49435f54342e8a4e7e3538f04",
     "images/jax.bib": "da197aff7a979c97c4b2135915e00a7e7ad5444f228f66caa131d03ccb0ea06e",
-    "images/matrices.bib": "692c56082fc04d6d3c99addefe129127981851a0106fdf8b0e75297a8ae8305e",
+    "images/matrices.bib": "adeed42269585bd8b1d7f494fa9afa2977b56624bd19148877d309c528c7f61c",
     "images/random_fields.bib": "799fca7a2b0cdf16140215757b06fc6001c88d638e20abf60f9194094fe21f01",
     "images/topology.bib": "4eb004a2864a2d68eb73f13f995235fd2cbaeeb8dfc46670d575732929ba79b6",
     "latex/README.md": "92442a29f3f733e112d5876774e8e9e234b31281024f9426171cfeb4c5323988",
@@ -79,8 +79,8 @@
     "notation/random-field-applications-notation.md": "2879e3b208ed5c950b5d2eb0b5f3c68d0bcd7343726c6a8ac800126fbfb26b6a",
     "notation/thesis-notation.md": "74680c16cf72592cf5c6d40aa947c918c2ea84b3cf106ad99fae64edb8573de4",
     "standards/README.md": "11c9e4041f42daceb708799a8cdbea7259e580a9ba723b0a969bbdd6249e66ca",
-    "standards/bibliography-key-migrations.csv": "9cca36143939b773d50fd0f35c2ac48beaed10a47a54e5b98346dc88f677161b",
-    "standards/bibliography.md": "956c74b313c93838006a5de856b5ac4202effe8f5a0ef65cf1792facb7acda89",
+    "standards/bibliography-key-migrations.csv": "11bb746c03fe944e708de2ca77817a90c9c2a7e74a462cc11125166584c2f4c8",
+    "standards/bibliography.md": "655216107dc4583f013b0913abef7a43aff07eeeabad829adeb1863c0280b8d0",
     "standards/compilation.md": "f9550d71c6f7638b670bec70c32a4b6fda8ef863061117f4e7519e454a45bd90",
     "standards/documentation.md": "cfa63b04b3ed3ceed37f4e7039906a1dc50600357a8b7ae6ec1f7d4a6fbfac4c",
     "standards/github-publishing.md": "8a194e9a8ac6923a88411db4b98da55682c5270c850e890a845007c49ac4007e",
@@ -107,7 +107,7 @@
     "standards/tooling/requirements-types.txt": "666a434a6a9cb048479a6d621df13c5bbb88b6083b914024e9c2115e7d9e0513",
     "standards/validation.md": "eda037e412b6938b08dd8088d8ea2bf03fb98fd25620dcedf7342437d4b100e4",
     "standards/writing.md": "c9214aac3e60376417761db9343b5116a44d7430ec3bfcf94a4d74a22d1566a1",
-    "MANIFEST.json": "eb36a72a4f14e37b39d31c93bd73d5e1a11c3a937841b1b4c0fdc39c6e4bdf71"
+    "MANIFEST.json": "27d3357ea7750f0b545cf824f09b1cb195601f8f0f1b41bf955199edb1897bc5"
   },
-  "previous_archive_sha256": "a032b4ad7ff9143272a6b880f96be2a377418b4f15a429766ae94115e2ea3875"
+  "previous_archive_sha256": "1568d2fddc736ed34487bccc770bec625f9884a4613dc32a9d424355935a0d0e"
 }

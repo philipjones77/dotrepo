@@ -1,0 +1,37 @@
+# Merge these sections into the consumer's root pyproject.toml; preserve project metadata.
+# Review both Python targets and the maintained roots against the consumer's runtime support.
+# Tool version pins are supplied separately in requirements-dev.txt and requirements-types.txt.
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+force-exclude = true
+unsafe-fixes = false
+extend-exclude = [
+  ".venv", ".venv-lint", ".cache", ".mypy_cache", ".pytest_cache", ".ruff_cache",
+  "build", "dist", "*.egg-info", "node_modules",
+]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B", "UP"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+line-ending = "lf"
+docstring-code-format = true
+
+[tool.pyright]
+pythonVersion = "3.10"
+typeCheckingMode = "standard"
+# These are illustrative roots: include every maintained source/test tree in the consumer.
+include = ["src", "tests", "tools"]
+exclude = [
+  "**/__pycache__", ".venv", ".venv-lint", ".cache", ".mypy_cache", ".pytest_cache",
+  ".ruff_cache", "build", "dist", "**/*.egg-info", "node_modules",
+]
+# Install the consumer's package/dependencies; add only reviewed real import roots if needed.
+# Disable Pylance's automatic roots in editor settings, not via an unsupported TOML option.
+extraPaths = []
+reportUnnecessaryTypeIgnoreComment = "warning"
+enableTypeIgnoreComments = false

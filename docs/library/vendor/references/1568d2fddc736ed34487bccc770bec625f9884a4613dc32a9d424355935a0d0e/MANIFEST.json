@@ -1,0 +1,632 @@
+{
+  "artifact": "references-assets",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "7089870b03f1803fc196a179828b6035515be67106e2cc093f9bd29ce8d4de07",
+      "size": 4247,
+      "source": "assets/README.md"
+    },
+    {
+      "path": "bibliography/adhoc.bib",
+      "sha256": "3e0b27e2a3aedaa9328a50cb91ef074b995469114594afa421a0d03cbf69403d",
+      "size": 29398,
+      "source": "bibliography/library/adhoc.bib"
+    },
+    {
+      "path": "bibliography/biostatistics.bib",
+      "sha256": "e31a3d73fb37a6c5bd9371553d74650dcd4e5293a8557c8b44c4b46de353a547",
+      "size": 71604,
+      "source": "bibliography/library/biostatistics.bib"
+    },
+    {
+      "path": "bibliography/computational.bib",
+      "sha256": "a31a68bd81ccd309a456eadc4b453945983598490801390edb323d5014479849",
+      "size": 512664,
+      "source": "bibliography/library/computational.bib"
+    },
+    {
+      "path": "bibliography/datasets.bib",
+      "sha256": "906f213d04b390da1649cfaf5578424f0409a2f7cdacd9f5337a0496e6b076ae",
+      "size": 80998,
+      "source": "bibliography/library/datasets.bib"
+    },
+    {
+      "path": "bibliography/dictionary.bib",
+      "sha256": "598b151690534cbb7e1517f70e793509e9a66ab79a1c64906e2eca0dd313c4b3",
+      "size": 1602,
+      "source": "bibliography/library/dictionary.bib"
+    },
+    {
+      "path": "bibliography/encyclopedia.bib",
+      "sha256": "0cb62d4eb355e21e61f39e03af5ef7352b958f1ada7aa503880b31437f174de9",
+      "size": 1572,
+      "source": "bibliography/library/encyclopedia.bib"
+    },
+    {
+      "path": "bibliography/general.bib",
+      "sha256": "c231dbdb10d41d2cb42251716f9ab839cc3ee49c8ecf4438eff831fd3919b21e",
+      "size": 88810,
+      "source": "bibliography/library/general.bib"
+    },
+    {
+      "path": "bibliography/mathematics.bib",
+      "sha256": "fb87f9450c9864d3e078ecc2462b3f9989f2c370d21b8d13b4d9ab721af954bf",
+      "size": 306014,
+      "source": "bibliography/library/mathematics.bib"
+    },
+    {
+      "path": "bibliography/online.bib",
+      "sha256": "d10ce32ce34f979959cef92552ec069ce0f32a4a688067e534f33645889bed2a",
+      "size": 21220,
+      "source": "bibliography/library/online.bib"
+    },
+    {
+      "path": "bibliography/probability.bib",
+      "sha256": "291f646fd6e8a2ce6eb4bfa147e5294c450910bbe7c20802fe1130ba2af63c3e",
+      "size": 59096,
+      "source": "bibliography/library/probability.bib"
+    },
+    {
+      "path": "bibliography/random_fields.bib",
+      "sha256": "3b736fe158a591d405cd5185dff1ccc43a2162e48207ce8b8d36677b51b438cd",
+      "size": 1677166,
+      "source": "bibliography/library/random_fields.bib"
+    },
+    {
+      "path": "bibliography/software.bib",
+      "sha256": "525a5fd78dfce9718e0adda11e2dd58a0a5ff3d059292b839c600df6ff8c7ec7",
+      "size": 578166,
+      "source": "bibliography/library/software.bib"
+    },
+    {
+      "path": "bibliography/statistics.bib",
+      "sha256": "0f64157af66e193ce2e37930a9056204179a13d723a4edf7301e7c04564975cd",
+      "size": 178477,
+      "source": "bibliography/library/statistics.bib"
+    },
+    {
+      "path": "definitions/CT_asymptotic_objects.md",
+      "sha256": "2bb1ca58f4d92ec1ae47e7eff09abb24ccc4c87edf36d5060e384c8aace72da0",
+      "size": 25978,
+      "source": "definitions/library/CT_asymptotic_objects.md"
+    },
+    {
+      "path": "definitions/CT_boundary_layer_objects.md",
+      "sha256": "06b175223f6a543327967236cfb1f653e83622120533339d25780584b684ab08",
+      "size": 7024,
+      "source": "definitions/library/CT_boundary_layer_objects.md"
+    },
+    {
+      "path": "definitions/CT_comp_ssmm_phase1_pattern.md",
+      "sha256": "e86e87094dd4e02794f8d928fe401331e305887dc4fd6b78f70b47d3f8e71b76",
+      "size": 17942,
+      "source": "definitions/library/CT_comp_ssmm_phase1_pattern.md"
+    },
+    {
+      "path": "definitions/CT_computation_plan_objects.md",
+      "sha256": "cbee7ac712e91cbb2bcf789302257bd17c8f61b3ecb320ac0895fedd8835f4a7",
+      "size": 3501,
+      "source": "definitions/library/CT_computation_plan_objects.md"
+    },
+    {
+      "path": "definitions/CT_constraint_set_objects.md",
+      "sha256": "b4eeacdb6c686648df74834a94f8ddeaf93ab417ecf3d4f57190a8bc3d1b68aa",
+      "size": 4848,
+      "source": "definitions/library/CT_constraint_set_objects.md"
+    },
+    {
+      "path": "definitions/CT_deterministic_random_structures_objects.md",
+      "sha256": "606acda04a65c6b71b48763ae3e65515aebf92fbbb0c29ff5470f4dcf2ebf273",
+      "size": 24439,
+      "source": "definitions/library/CT_deterministic_random_structures_objects.md"
+    },
+    {
+      "path": "definitions/CT_diagnostic_objects.md",
+      "sha256": "c8313279457d665a977176f5e418ca0908cfe6075e69298759f63f390133e52e",
+      "size": 3083,
+      "source": "definitions/library/CT_diagnostic_objects.md"
+    },
+    {
+      "path": "definitions/CT_inference_bayesian_objects.md",
+      "sha256": "d099f9c95c4cedd1eea3f04fd09726a741ce62602021b53936a9b583743e1791",
+      "size": 1748,
+      "source": "definitions/library/CT_inference_bayesian_objects.md"
+    },
+    {
+      "path": "definitions/CT_inference_common_objects.md",
+      "sha256": "9145d87a0267c589f3cfb8ad83a06e3448233d9239f6834bf507cd8fb751a47d",
+      "size": 4341,
+      "source": "definitions/library/CT_inference_common_objects.md"
+    },
+    {
+      "path": "definitions/CT_inference_frequentist_objects.md",
+      "sha256": "ce77cfc295c63ebd1c55972d6065c2badd4585ee631b72751343f85040fc74c3",
+      "size": 1258,
+      "source": "definitions/library/CT_inference_frequentist_objects.md"
+    },
+    {
+      "path": "definitions/CT_inference_pipeline_objects.md",
+      "sha256": "5633f75b4cd6d1b943dd4a7c49c01a019d3757d842a1a5e1fb6b5337c5cd7d63",
+      "size": 2356,
+      "source": "definitions/library/CT_inference_pipeline_objects.md"
+    },
+    {
+      "path": "definitions/CT_inference_run_plan_objects.md",
+      "sha256": "41d903f4ba9a8de88eee6f6b66f95e0ca20438dd51071336a74a7bc74ef0bf3e",
+      "size": 1608,
+      "source": "definitions/library/CT_inference_run_plan_objects.md"
+    },
+    {
+      "path": "definitions/CT_io_objects.md",
+      "sha256": "9b15a40131e3f4752c7aac3a02be45cc653db6521f3e2d22728f53edf5204549",
+      "size": 5608,
+      "source": "definitions/library/CT_io_objects.md"
+    },
+    {
+      "path": "definitions/CT_manifold_geometry_objects.md",
+      "sha256": "0d2ebb09b5196827671dc2560f83bbe7d910df4d678fd6689bc61098376d09fa",
+      "size": 33797,
+      "source": "definitions/library/CT_manifold_geometry_objects.md"
+    },
+    {
+      "path": "definitions/CT_model_structure_objects.md",
+      "sha256": "34c70f2ebdb5037256eda7c85b0ddaea201a1495f579b8226be9b774fa418642",
+      "size": 23455,
+      "source": "definitions/library/CT_model_structure_objects.md"
+    },
+    {
+      "path": "definitions/CT_multivariate_kernel_objects.md",
+      "sha256": "82909a93767239567cba3655cfc211a7913957a75c83e707f0ad1a7eb14a4a8c",
+      "size": 10401,
+      "source": "definitions/library/CT_multivariate_kernel_objects.md"
+    },
+    {
+      "path": "definitions/CT_objective_objects.md",
+      "sha256": "159894d691fad3307fad134460ef51ca0da72fe42ec8b54feee39998dac3a1e5",
+      "size": 2837,
+      "source": "definitions/library/CT_objective_objects.md"
+    },
+    {
+      "path": "definitions/CT_observation_structure_objects.md",
+      "sha256": "f2dd3e1c5e0c0df168b07bb97bc5582b7dfb51af622c52c20cff1c940c571e6f",
+      "size": 24991,
+      "source": "definitions/library/CT_observation_structure_objects.md"
+    },
+    {
+      "path": "definitions/CT_one_input_kernel_objects.md",
+      "sha256": "39bfb0e16e69ee6d4b633754e867e97506aa6e350c886e976ba7cd2d422d7618",
+      "size": 143680,
+      "source": "definitions/library/CT_one_input_kernel_objects.md"
+    },
+    {
+      "path": "definitions/CT_operator_runtime_objects.md",
+      "sha256": "032209b78b8366e6121e9869cff55ebeb66e85207265cbdf7fc2979c3230dfe0",
+      "size": 10293,
+      "source": "definitions/library/CT_operator_runtime_objects.md"
+    },
+    {
+      "path": "definitions/CT_optimization_parameterization_objects.md",
+      "sha256": "b1261574ed1d5b5d1cd156bbdf5309f1e3e98cf6ce0782be8643abcfe81f650e",
+      "size": 4459,
+      "source": "definitions/library/CT_optimization_parameterization_objects.md"
+    },
+    {
+      "path": "definitions/CT_parameter_group_objects.md",
+      "sha256": "f11ee97873ffb5f39680db63ab490a9b13d443f8550c71e3d7c6006c4b2590b1",
+      "size": 21480,
+      "source": "definitions/library/CT_parameter_group_objects.md"
+    },
+    {
+      "path": "definitions/CT_pipeline_objects.md",
+      "sha256": "1ee4f0106aeea11f5dbdd15b1b0133959dd499047ffceb4f3472d9d339399fc0",
+      "size": 2204,
+      "source": "definitions/library/CT_pipeline_objects.md"
+    },
+    {
+      "path": "definitions/CT_prediction_bayesian_objects.md",
+      "sha256": "760ee7e26b436b021a652c168e711fdb13848dfed9ca430d8ae29d6d1bd0bad6",
+      "size": 1088,
+      "source": "definitions/library/CT_prediction_bayesian_objects.md"
+    },
+    {
+      "path": "definitions/CT_prediction_common_objects.md",
+      "sha256": "49a1ad71513d74a98e977d0d7fcf9774a4882e37b04874b5c1261c6f3571864e",
+      "size": 2401,
+      "source": "definitions/library/CT_prediction_common_objects.md"
+    },
+    {
+      "path": "definitions/CT_prediction_frequentist_objects.md",
+      "sha256": "337b1474518e5d9c712d667b8f537e05e6bba61f5def7dbb3daa64de43bf822a",
+      "size": 1007,
+      "source": "definitions/library/CT_prediction_frequentist_objects.md"
+    },
+    {
+      "path": "definitions/CT_prediction_pipeline_objects.md",
+      "sha256": "3c4d5aa339fbbb2a3ec2fc86526c58b702bea68d720e8814860daa816b03ebda",
+      "size": 2123,
+      "source": "definitions/library/CT_prediction_pipeline_objects.md"
+    },
+    {
+      "path": "definitions/CT_prediction_run_plan_objects.md",
+      "sha256": "f2af62b9302ea13a5fa3ea636fe95c025f69862f4d3988f9f33846573f61a73f",
+      "size": 1468,
+      "source": "definitions/library/CT_prediction_run_plan_objects.md"
+    },
+    {
+      "path": "definitions/CT_random_runtime_objects.md",
+      "sha256": "674b1e4b6f46d7852470cff43f5d6a95b1669445848fadbd3843777782c4be88",
+      "size": 1747,
+      "source": "definitions/library/CT_random_runtime_objects.md"
+    },
+    {
+      "path": "definitions/CT_real_data_objects.md",
+      "sha256": "94c900d3d50463b06832a20512fd6baf7fed52d42c5ffd47342b9413a2b28c98",
+      "size": 12606,
+      "source": "definitions/library/CT_real_data_objects.md"
+    },
+    {
+      "path": "definitions/CT_representation_objects.md",
+      "sha256": "7f7fbae9d42fa0765cc3f7346bb1a10c268fb0c4b4efc200fd14f05744589c2d",
+      "size": 15968,
+      "source": "definitions/library/CT_representation_objects.md"
+    },
+    {
+      "path": "definitions/CT_simulation_analysis_pattern_objects.md",
+      "sha256": "76c32579234210b0054a505546265ef7e12eaacfc35a07dcf5d8bab0dd56ae7e",
+      "size": 21620,
+      "source": "definitions/library/CT_simulation_analysis_pattern_objects.md"
+    },
+    {
+      "path": "definitions/CT_simulation_objects.md",
+      "sha256": "c6349b48c1768a0fb738a4c2ff11cacc925b435f56b541d3c54e47278762fc3e",
+      "size": 10675,
+      "source": "definitions/library/CT_simulation_objects.md"
+    },
+    {
+      "path": "definitions/CT_three_input_kernel_objects.md",
+      "sha256": "c7a773f7d2616d86365ad1b80522836bba2f16f252788fdfb186e03dca37068b",
+      "size": 1228,
+      "source": "definitions/library/CT_three_input_kernel_objects.md"
+    },
+    {
+      "path": "definitions/CT_two_input_kernel_objects.md",
+      "sha256": "7b40ae300532939e33fdf95d3d1c9ed18cd246df9f0f068ca9721656b2ee0bd0",
+      "size": 200845,
+      "source": "definitions/library/CT_two_input_kernel_objects.md"
+    },
+    {
+      "path": "definitions/CT_visualization_objects.md",
+      "sha256": "7c44242dfbdae9e8e9a8aa42414172dfa274d07426e9c64ca4bd7a6302dc620e",
+      "size": 7140,
+      "source": "definitions/library/CT_visualization_objects.md"
+    },
+    {
+      "path": "definitions/evolving-surface-discretisation.md",
+      "sha256": "fcf243d6f4257a45acce735509942786dba94fc909a7b3444af347f12473ad6e",
+      "size": 5173,
+      "source": "definitions/library/evolving-surface-discretisation.md"
+    },
+    {
+      "path": "glossaries/abbreviations.bib",
+      "sha256": "bf366976dbf926ba6fbe008a75534008ed43ead8d122d204f037d03022976d67",
+      "size": 53834,
+      "source": "glossaries/library/abbreviations.bib"
+    },
+    {
+      "path": "glossaries/entries.bib",
+      "sha256": "758e59d76c44be1769975352f683c7c4a2eeb942446832229e1b5214140c6ad5",
+      "size": 79310,
+      "source": "glossaries/library/entries.bib"
+    },
+    {
+      "path": "glossaries/entries_dictionary.bib",
+      "sha256": "e24621bc19087f07dd20c40db6af39ad804a6cb729079a4709d946d8470da1d6",
+      "size": 842,
+      "source": "glossaries/library/entries_dictionary.bib"
+    },
+    {
+      "path": "glossaries/index.bib",
+      "sha256": "8a1ae2952d91426419f1e12bb65547be6f821df4841997842b7d5fcf87c92480",
+      "size": 506,
+      "source": "glossaries/library/index.bib"
+    },
+    {
+      "path": "glossaries/symbols.bib",
+      "sha256": "24fe5484f536de6282407cb63019302d6b2907a3d33f4a9922c64f512af0805a",
+      "size": 76625,
+      "source": "glossaries/library/symbols.bib"
+    },
+    {
+      "path": "images/README.md",
+      "sha256": "f0dea39fc0ea185f7cef0f4807e1f0bc264c26cd2e422249a34d47f1e8b35d56",
+      "size": 967,
+      "source": "images/library/README.md"
+    },
+    {
+      "path": "images/foxh.bib",
+      "sha256": "c42d5df6a0324cef52eb5b469ad47c63495f18f05f226be4e50c8f99c882ee8b",
+      "size": 77,
+      "source": "images/library/foxh.bib"
+    },
+    {
+      "path": "images/hierarchical.bib",
+      "sha256": "76274d91df4799149beafb4985c2a3c5d93634d49435f54342e8a4e7e3538f04",
+      "size": 80,
+      "source": "images/library/hierarchical.bib"
+    },
+    {
+      "path": "images/jax.bib",
+      "sha256": "da197aff7a979c97c4b2135915e00a7e7ad5444f228f66caa131d03ccb0ea06e",
+      "size": 18812,
+      "source": "images/library/jax.bib"
+    },
+    {
+      "path": "images/matrices.bib",
+      "sha256": "692c56082fc04d6d3c99addefe129127981851a0106fdf8b0e75297a8ae8305e",
+      "size": 7985,
+      "source": "images/library/matrices.bib"
+    },
+    {
+      "path": "images/random_fields.bib",
+      "sha256": "799fca7a2b0cdf16140215757b06fc6001c88d638e20abf60f9194094fe21f01",
+      "size": 6724,
+      "source": "images/library/random_fields.bib"
+    },
+    {
+      "path": "images/topology.bib",
+      "sha256": "4eb004a2864a2d68eb73f13f995235fd2cbaeeb8dfc46670d575732929ba79b6",
+      "size": 91,
+      "source": "images/library/topology.bib"
+    },
+    {
+      "path": "latex/README.md",
+      "sha256": "92442a29f3f733e112d5876774e8e9e234b31281024f9426171cfeb4c5323988",
+      "size": 2704,
+      "source": "latex/README.md"
+    },
+    {
+      "path": "latex/packages/README.md",
+      "sha256": "fb1801250a9a8819bf8c5a610761749dde9f69bc5814b2e8cfded4cfbb7a0e27",
+      "size": 1282,
+      "source": "latex/packages/README.md"
+    },
+    {
+      "path": "latex/packages/global_commands.sty",
+      "sha256": "6ef21a7a9e5e7ad02e7358a68565d1a5a168af2ca913d2fc95c0374e8afcacd8",
+      "size": 1340,
+      "source": "latex/packages/global_commands.sty"
+    },
+    {
+      "path": "latex/packages/preamble.sty",
+      "sha256": "d4b4b706c1f39975bdd1239982d632a19a63a007c07c3cfa2b26dadb334af47b",
+      "size": 15401,
+      "source": "latex/packages/preamble.sty"
+    },
+    {
+      "path": "latex/packages/references-assets.sty",
+      "sha256": "031c1241f74103cb5303d3e93e0b80b050dcc3a21e021a55e5eee56427d12a03",
+      "size": 1006,
+      "source": "latex/packages/references-assets.sty"
+    },
+    {
+      "path": "latex/patterns/README.md",
+      "sha256": "72d156d5ce771bb8d2acae6d209229a3449b83268a2a995a98e53d6790958dec",
+      "size": 683,
+      "source": "latex/patterns/README.md"
+    },
+    {
+      "path": "latex/standards/README.md",
+      "sha256": "6aab602b860ed6cfd36ad49a860beedc7b42fa798e133b79d41d73d49a176c01",
+      "size": 530,
+      "source": "latex/standards/README.md"
+    },
+    {
+      "path": "latex/tooling/README.md",
+      "sha256": "e99f3f8c922a598b3595962e2caea5e0d5b45b3125cdccb1417f5dd72a077773",
+      "size": 298,
+      "source": "latex/tooling/README.md"
+    },
+    {
+      "path": "notation/notation_objects.md",
+      "sha256": "273c64609307c2fd28dd80cdcc62fa1a839e726dc0a67b96f81b6e20a2481f42",
+      "size": 118248,
+      "source": "notation/library/notation_objects.md"
+    },
+    {
+      "path": "notation/numerical-notation.md",
+      "sha256": "98f4d67fdada3c27d52a31ad9026f3b15c1076faca4f314b694be926487bc815",
+      "size": 10647,
+      "source": "notation/library/numerical-notation.md"
+    },
+    {
+      "path": "notation/random-field-applications-notation.md",
+      "sha256": "2879e3b208ed5c950b5d2eb0b5f3c68d0bcd7343726c6a8ac800126fbfb26b6a",
+      "size": 11834,
+      "source": "notation/library/random-field-applications-notation.md"
+    },
+    {
+      "path": "notation/thesis-notation.md",
+      "sha256": "74680c16cf72592cf5c6d40aa947c918c2ea84b3cf106ad99fae64edb8573de4",
+      "size": 790,
+      "source": "notation/library/thesis-notation.md"
+    },
+    {
+      "path": "standards/README.md",
+      "sha256": "11c9e4041f42daceb708799a8cdbea7259e580a9ba723b0a969bbdd6249e66ca",
+      "size": 7818,
+      "source": "docs/standards/README.md"
+    },
+    {
+      "path": "standards/bibliography-key-migrations.csv",
+      "sha256": "9cca36143939b773d50fd0f35c2ac48beaed10a47a54e5b98346dc88f677161b",
+      "size": 22435,
+      "source": "docs/standards/bibliography-key-migrations.csv"
+    },
+    {
+      "path": "standards/bibliography.md",
+      "sha256": "956c74b313c93838006a5de856b5ac4202effe8f5a0ef65cf1792facb7acda89",
+      "size": 11362,
+      "source": "docs/standards/bibliography.md"
+    },
+    {
+      "path": "standards/compilation.md",
+      "sha256": "f9550d71c6f7638b670bec70c32a4b6fda8ef863061117f4e7519e454a45bd90",
+      "size": 4752,
+      "source": "docs/standards/compilation.md"
+    },
+    {
+      "path": "standards/documentation.md",
+      "sha256": "cfa63b04b3ed3ceed37f4e7039906a1dc50600357a8b7ae6ec1f7d4a6fbfac4c",
+      "size": 2597,
+      "source": "docs/standards/documentation.md"
+    },
+    {
+      "path": "standards/github-publishing.md",
+      "sha256": "8a194e9a8ac6923a88411db4b98da55682c5270c850e890a845007c49ac4007e",
+      "size": 6184,
+      "source": "docs/standards/github-publishing.md"
+    },
+    {
+      "path": "standards/glossary-and-notation.md",
+      "sha256": "75b900a57debb6420e46766fc2cfa4aead01762755a294bdd1e62d4ceb20e36a",
+      "size": 10326,
+      "source": "docs/standards/glossary-and-notation.md"
+    },
+    {
+      "path": "standards/images.md",
+      "sha256": "f7d4af64adf1b0e60027502d1ac8b454270e7ee2c5c5217d0cefe56e53ac221a",
+      "size": 3971,
+      "source": "docs/standards/images.md"
+    },
+    {
+      "path": "standards/jax.md",
+      "sha256": "219a087e8c9891bf4e3435a2047822026e987a3b23bc090bf97232adddb027f3",
+      "size": 5932,
+      "source": "docs/standards/jax.md"
+    },
+    {
+      "path": "standards/latex-macros.md",
+      "sha256": "7187acf4a1cf45e9a9b66d12c35865f8b7952377d9431220fe189523d700d2fb",
+      "size": 12718,
+      "source": "docs/standards/latex-macros.md"
+    },
+    {
+      "path": "standards/latex.md",
+      "sha256": "9e5bbc1c558b13af1ea517b35032925004c4c47a6857a48150744fd667091c9f",
+      "size": 62426,
+      "source": "docs/standards/latex.md"
+    },
+    {
+      "path": "standards/markdown.md",
+      "sha256": "d9450685ad22c898c59b29c4335bcadc0c77a87dab64d3750caad2c3ae3ec5ca",
+      "size": 2759,
+      "source": "docs/standards/markdown.md"
+    },
+    {
+      "path": "standards/math-interchange.md",
+      "sha256": "e4fa1b15a49068eef5bef38025b1d49b394f95b45d71d8226a7256cf5cd3341e",
+      "size": 7378,
+      "source": "docs/standards/math-interchange.md"
+    },
+    {
+      "path": "standards/python-analysis.md",
+      "sha256": "e723dc5f147d1fc14fb64ab71829035b38b9d2c2be0c02acb6d0506d9493ab5b",
+      "size": 9282,
+      "source": "docs/standards/python-analysis.md"
+    },
+    {
+      "path": "standards/python.md",
+      "sha256": "11b3dd7ab80d384c7a03f644911c44d37d7a461cb4fa8790c2f14b73b0963f19",
+      "size": 5960,
+      "source": "docs/standards/python.md"
+    },
+    {
+      "path": "standards/repository-layout.md",
+      "sha256": "9719fb35cab0293e528710d251f8e236f2bd69193ad17cdb917be32f6ba2a8e5",
+      "size": 4164,
+      "source": "docs/standards/repository-layout.md"
+    },
+    {
+      "path": "standards/source-code.md",
+      "sha256": "b46e75a34cc81710d6e7f76c0adcf659280565a68bfd4739aaa7082867553fff",
+      "size": 1968,
+      "source": "docs/standards/source-code.md"
+    },
+    {
+      "path": "standards/tooling-assets.md",
+      "sha256": "69b8b575600b4db55e4bf100c2c1e299759db8825630666bb26f29a58b93d8c0",
+      "size": 11516,
+      "source": "docs/standards/tooling-assets.md"
+    },
+    {
+      "path": "standards/tooling.md",
+      "sha256": "0a05ca3c5967ebc3854ce88d4096d6c2053b9551e2e7cbeb4239961b4c5e1d06",
+      "size": 10139,
+      "source": "docs/standards/tooling.md"
+    },
+    {
+      "path": "standards/tooling/.editorconfig",
+      "sha256": "1ec7e28bab5be0a37c79e5b64d4e9a2ff0f127b34c95c583da41f663f6a56fb0",
+      "size": 345,
+      "source": ".editorconfig"
+    },
+    {
+      "path": "standards/tooling/.mdformat.toml",
+      "sha256": "8b9f4645ea3fb96374c61962c6d772876c722a0e3df1a8c5518e29e272c29e01",
+      "size": 48,
+      "source": ".mdformat.toml"
+    },
+    {
+      "path": "standards/tooling/.pymarkdown.json",
+      "sha256": "1430676d3a593396788cdc7c40e9d499c4ef936cbb94de9fa4ec4810c039ada4",
+      "size": 162,
+      "source": ".pymarkdown.json"
+    },
+    {
+      "path": "standards/tooling/editor-settings.example.json",
+      "sha256": "f049f286f6f0a96366ed5edcfe168e94711a94f87807f474488e7a2102fcd1ed",
+      "size": 686,
+      "source": "tools/editor-settings.example.json"
+    },
+    {
+      "path": "standards/tooling/lint_repo.py",
+      "sha256": "55106ca4a221c97e92d4168379d7a557997562ac8133ccf9e0b6865e46a5177b",
+      "size": 3605,
+      "source": "tools/lint_repo.py"
+    },
+    {
+      "path": "standards/tooling/pyproject.example.toml",
+      "sha256": "a44d98f0ec7506f80118d54262dc05e7fea8fcfe253d5a7289f8084fdc7483a3",
+      "size": 1393,
+      "source": "tools/pyproject.example.toml"
+    },
+    {
+      "path": "standards/tooling/requirements-dev.txt",
+      "sha256": "cd8e617f73e2c0df0bc09135d96702dfbe31c6ff4906aa8e8e0fb2f7f9ededf1",
+      "size": 234,
+      "source": "tools/requirements-dev.txt"
+    },
+    {
+      "path": "standards/tooling/requirements-types.txt",
+      "sha256": "666a434a6a9cb048479a6d621df13c5bbb88b6083b914024e9c2115e7d9e0513",
+      "size": 72,
+      "source": "tools/requirements-types.txt"
+    },
+    {
+      "path": "standards/validation.md",
+      "sha256": "eda037e412b6938b08dd8088d8ea2bf03fb98fd25620dcedf7342437d4b100e4",
+      "size": 5970,
+      "source": "docs/standards/validation.md"
+    },
+    {
+      "path": "standards/writing.md",
+      "sha256": "c9214aac3e60376417761db9343b5116a44d7430ec3bfcf94a4d74a22d1566a1",
+      "size": 119962,
+      "source": "docs/standards/writing.md"
+    }
+  ],
+  "generated": "2026-12-09",
+  "layout": "structured",
+  "schema_version": 1
+}

@@ -2,6 +2,12 @@
 
 ## Current Cross-Machine Handoff
 
+For the latest PC-PHILIP-WINDOWS maintenance state, read the
+[December 11 Windows/WSL maintenance handoff](docs/ai/sessions/2026-12-11-pc-philip-windows-maintenance.md).
+It records completed installers, WSL compaction, seven reconciled repositories,
+verified GPU checks, and the remaining restart and account-verification steps.
+These results apply to this machine; verify other hardware independently.
+
 On PhilipSecond, read the
 [November 8 PhilipSecond Windows upgrade pass](docs/ai/sessions/2026-11-08-philipsecond-windows-upgrade.md)
 before continuing: it records the reconciled checkouts, the GPU code 43 reboot
